@@ -1,6 +1,6 @@
 ## Hi there 👋
 I'm Matt, a Senior Cloud Engineer based in Illinois.
-In my work, I focus on Infrastructure, Automation, Authentication and Security. I work with PowerShell, Bash Terraform and CloudFormation to deploy Infrastrucuture as Code.
+In my work, I focus on Infrastructure, Automation, Authentication and Security. I work with PowerShell, Bash Terraform and CloudFormation to deploy Infrastrucuture as Code.  
 In my freetime I 
  - automate my home with Home Assistant
  - Utilize Obsidian.md to creat fanntastical worlds for DnD and other TTRPGs
